@@ -25,7 +25,9 @@ Notice the `make` file will construct a `hello` file inside `/PDI/example_codes/
 >
 >>make 
 
-Now, in order to run `hello`, run the line `./example_codes/hello example_images/biel.png`
+Now, in order to run `hello`, run the line 
+
+`./example_codes/hello example_images/biel.png`
 
 A small window with a child picture shall appear. :)
 
