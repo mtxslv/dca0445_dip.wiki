@@ -6,6 +6,7 @@ Let's suppose our code `hello.cpp` are in a folder called `example_codes`. The `
      hello.cpp
   \example_images
      biel.png
-  make`
+  make
+***`
 
 
